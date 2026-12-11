@@ -1,6 +1,3 @@
 {
-  "project_id": "YOUR_SITE_PROJECT_ID",
-  "static": {
-    "directory": "dist"
-  }
+  "project_id": "YOUR_SITE_PROJECT_ID"
 }

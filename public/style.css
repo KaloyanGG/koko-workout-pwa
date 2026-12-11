@@ -4,3 +4,5 @@
 .summary{grid-template-rows:auto auto;align-items:center}.summary>div:first-child{min-width:0}.summary h2{line-height:1.15;min-height:2.3em;display:flex;align-items:center}.week{align-self:center;white-space:nowrap}@media(min-width:540px){.summary h2{min-height:1.15em}}
 
 @media(max-width:420px){.summary h2{font-size:22px}}
+
+.syncLine{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--muted);gap:10px;margin-bottom:8px}.syncLine button{padding:0 10px}.syncLine span{flex:1}
