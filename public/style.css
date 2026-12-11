@@ -6,3 +6,5 @@
 @media(max-width:420px){.summary h2{font-size:22px}}
 
 .syncLine{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--muted);gap:10px;margin-bottom:8px}.syncLine button{padding:0 10px}.syncLine span{flex:1}
+
+.noteDisclosure{margin-top:8px}.noteDisclosure summary{font-size:13px;font-weight:600;color:var(--green);cursor:pointer;padding:9px 0;list-style-position:inside}.noteDisclosure .note{margin-top:0}.noteDisclosure .noteLabel{margin-top:4px}
