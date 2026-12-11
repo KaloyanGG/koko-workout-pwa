@@ -1,1 +1,32 @@
-window.EXERCISES=[{"id": 4, "name": "Примерно упражнение A", "group": 0, "alt": false, "sets": 2, "target": "6-10", "rir": "1-2", "history": []}, {"id": 17, "name": "Примерно упражнение B", "group": 1, "alt": false, "sets": 2, "target": "6-10", "rir": "1-2", "history": []}, {"id": 26, "name": "Примерно упражнение C", "group": 2, "alt": false, "sets": 2, "target": "6-10", "rir": "1-2", "history": []}];
+window.EXERCISES = [
+  {
+    id: 4,
+    name: 'Примерно упражнение A',
+    group: 0,
+    alt: false,
+    sets: 2,
+    target: '6-10',
+    rir: '1-2',
+    history: [],
+  },
+  {
+    id: 17,
+    name: 'Примерно упражнение B',
+    group: 1,
+    alt: false,
+    sets: 2,
+    target: '6-10',
+    rir: '1-2',
+    history: [],
+  },
+  {
+    id: 26,
+    name: 'Примерно упражнение C',
+    group: 2,
+    alt: false,
+    sets: 2,
+    target: '6-10',
+    rir: '1-2',
+    history: [],
+  },
+];
