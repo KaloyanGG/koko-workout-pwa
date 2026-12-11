@@ -11,9 +11,15 @@
 
 /* Sliding active segment and quick directional workout transition. */
 #nav{isolation:isolate}
-#nav::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:5px;bottom:5px;left:5px;width:calc((100% - 22px)/3);border-radius:12px;background:white;box-shadow:var(--shadow);transform:translateX(0);transition:transform 230ms cubic-bezier(.2,.75,.25,1)}
+#nav::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:5px;bottom:5px;left:5px;width:calc((100% - 22px)/3);border-radius:12px;background:white;box-shadow:var(--shadow);transform:translateX(0);transition:transform 260ms cubic-bezier(.25,.7,.25,1)}
 #nav[data-active="1"]::before{transform:translateX(calc(100% + 6px))}
 #nav[data-active="2"]::before{transform:translateX(calc(200% + 12px))}
-#nav button{position:relative;transition:color 180ms ease}
+#nav button{position:relative;transition:color 260ms ease}
 #nav button.active{background:transparent;box-shadow:none}
 @media(prefers-reduced-motion:reduce){#nav::before,#nav button{transition:none}}
+
+/* Two opaque panels move on the same track: no opacity flash or text fade. */
+#workoutStage{position:relative}
+#workoutStage.is-switching{overflow:clip;overflow-clip-margin:8px}
+.workout-outgoing{position:absolute;top:0;left:0;right:0;pointer-events:none;background:var(--bg)}
+#workoutStage.is-switching #cards,#workoutStage.is-switching .workout-outgoing{will-change:transform}
