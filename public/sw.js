@@ -1,4 +1,4 @@
-const CACHE = 'koko-workout-v7';
+const CACHE = 'koko-workout-v8';
 const ASSETS = [
   './',
   './index.html',

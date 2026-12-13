@@ -446,7 +446,7 @@ async function sync() {
     status(
       Object.keys(state.pending).length
         ? 'Чакащи промени'
-        : 'Синхронизирано · тестова таблица',
+        : 'Синхронизирано с Google Sheets',
     );
   } catch (error) {
     save();
